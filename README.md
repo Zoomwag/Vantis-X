@@ -14,11 +14,12 @@ The flight controller is being designed specifically for Vantis-X rather than us
 
 **Board overview**
 
-![Flight controller overview](https://github.com/user-attachments/assets/8eea7abb-85fb-49e4-922a-a9f101639a05)
+<img width="392" height="299" alt="image" src="https://github.com/user-attachments/assets/1bce52fb-405e-46be-8f6e-38348cc94975" />
+
 
 **3D model**
 
-![Flight controller 3D model](https://github.com/user-attachments/assets/06632110-cac9-4f71-8b95-1295c2ae6703)
+![Flight controller 3D model<img width="1311" height="749" alt="image" src="https://github.com/user-attachments/assets/1aa09fac-2c7f-4a72-9096-c08f7bdf2de7" />
 
 **Schematic**
 
@@ -28,13 +29,17 @@ The flight controller is being designed specifically for Vantis-X rather than us
 
 The PCB layout translates the circuit schematic into a physical board, with component placement, routing and grounding all considered during the design.
 
-![PCB layer 1](https://github.com/user-attachments/assets/a161cc43-932e-4906-a4a9-b5d414013f0c)
+<img width="667" height="460" alt="image" src="https://github.com/user-attachments/assets/95e3c48f-bc18-4c42-9ad7-f10780d7d659" />
 
-![PCB layer 2](https://github.com/user-attachments/assets/668ae79c-cd84-4791-b4a1-9d645ad60420)
 
-![PCB layer 3](https://github.com/user-attachments/assets/1d039bbe-1a09-454a-8218-ca065d1c6b65)
+<img width="603" height="413" alt="image" src="https://github.com/user-attachments/assets/b16ee4d6-eb8f-4fdc-b365-c92d886b6de1" />
 
-![PCB layout detail](https://github.com/user-attachments/assets/bf4c0ca4-ae57-4a87-a3a9-a524c2f1104f)
+
+<img width="596" height="419" alt="image" src="https://github.com/user-attachments/assets/98e44e4a-8812-4caa-92d1-bf7bb5750e2e" />
+
+
+<img width="577" height="417" alt="image" src="https://github.com/user-attachments/assets/aa43a96d-a2a2-4c6e-95ff-3dbaa5660ff7" />
+
 
 ## BOM
 
