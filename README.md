@@ -61,3 +61,7 @@ Here you can see this is the BOM for the plane. It has all the parts you need to
 The project is being developed from the initial CAD and electronics designs through to assembly and flight testing. The journal documents the process, including design changes and technical progress.
 
 [View the development journal](https://github.com/Zoomwag/Vantis-X/blob/main/JOURNAL.md)
+
+## Final Render:
+
+<img width="3840" height="1630" alt="Body for william" src="https://github.com/user-attachments/assets/2775f350-5a1d-445a-8293-e6e740fb35c1" />
