@@ -1,3 +1,9 @@
+'
+# for reviewer
+
+I am not exactly sure what is meant by this message as these files never  existed and there were no commits on the 25 of october
+<img width="467" height="71" alt="image" src="https://github.com/user-attachments/assets/8d3a3d74-3909-493a-8c70-1dc3fbdda102" />
+
 # Vantis-X
 
 Vantis-X is a high-performance fixed-wing UAV with a custom-designed flight controller. The aircraft is designed to be fully 3D-printed, with a focus on lightweight construction and integrating the airframe and electronics into one system.
