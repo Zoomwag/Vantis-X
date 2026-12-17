@@ -56,6 +56,9 @@ Here you can see this is the BOM for the plane. It has all the parts you need to
 | Aircraft type | Fixed-wing UAV |
 | Flight controller | Custom-designed |
 
+## How to build
+
+To ensure all components remain secure and protected during landing, Vantis uses a foam mounting system, as it does not have dedicated landing gear. Each component is attached to a piece of foam using hot glue, which helps hold everything in place while providing some cushioning against impacts. The foam itself is then securely attached to the main frame, also using hot glue. This creates a simple, lightweight mounting system that helps protect the electronics during landing.
 ## Development
 
 The project is being developed from the initial CAD and electronics designs through to assembly and flight testing. The journal documents the process, including design changes and technical progress.
